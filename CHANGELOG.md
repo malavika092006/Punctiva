@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [c29a096] - 2026-12-24 14:39:11 IST
+
+- **Progression**: `bf04b76` --> `dd1aead` --> `c29a096`
+- **Old Commit Hash**: `bf04b76` (changelog commit: `dd1aead`)
+- **New Commit Hash**: `c29a096`
+- **Timestamp (IST)**: `2026-12-24 14:39:11 IST`
+- **Commit Message**: `feat(core): implement M1 models, storage, theme and navigation shell`
+
+### Progression Summary
+Implemented Milestone M1: Material 3 light/dark AppTheme, JSON-serializable models (QuizAttempt, UserProgress, AppSettings), offline SharedPreferences StorageService, PunctivaController with streak/mastery/bookmark logic, and 4-tab NavigationBar shell. Added unit tests for models and controller persistence. Verified flutter analyze (0 errors) and flutter test (5/5 passed). Screenshot not captured.
+
+### Keylogger Report
+Latest log 2026-12-24__14-21-48.log (2285 bytes) reflects the user approving the M1 commit checkpoint in VS Code/OpenCode with 'yes'. Matches commit c29a096 containing core models, storage, theme, and tests.
+
+---
+
 ## [bf04b76] - 2026-12-24 14:36:56 IST
 
 - **Progression**: `50642ff` --> `2832881` --> `bf04b76`
