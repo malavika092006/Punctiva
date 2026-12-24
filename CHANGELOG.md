@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [6bfa220] - 2026-12-24 14:45:11 IST
+
+- **Progression**: `23616d5` --> `8eb8895` --> `6bfa220`
+- **Old Commit Hash**: `23616d5` (changelog commit: `8eb8895`)
+- **New Commit Hash**: `6bfa220`
+- **Timestamp (IST)**: `2026-12-24 14:45:11 IST`
+- **Commit Message**: `feat(learn): implement M3 rules catalog and lesson detail screens`
+
+### Progression Summary
+Implemented Milestone M3: built the searchable, filterable LearnScreen with category and Saved chips, mastery bars, completion badges, and bookmarks. Built LessonDetailScreen with hero mark badge, rule explanation, incorrect/correct example cards, common mistakes, completion toggle, and Practice CTA. Verified flutter analyze (0 errors) and flutter test (5/5 passed). Screenshot not captured.
+
+### Keylogger Report
+Latest log 2026-12-24__14-21-48.log (2295 bytes) reflects user approval ('yes') for the M3 commit checkpoint. Matches commit 6bfa220 containing LearnScreen and LessonDetailScreen.
+
+---
+
 ## [23616d5] - 2026-12-24 14:41:56 IST
 
 - **Progression**: `c29a096` --> `b083a30` --> `23616d5`
