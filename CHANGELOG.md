@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [807a06b] - 2026-12-24 12:11:05 IST
+
+- **Progression**: `9aac91b` --> `807a06b`
+- **Old Commit Hash**: `9aac91b`
+- **New Commit Hash**: `807a06b`
+- **Timestamp (IST)**: `2026-12-24 12:11:05 IST`
+- **Commit Message**: `docs(plan): add Punctiva implementation plan and milestones`
+
+### Progression Summary
+Added IMPLEMENTATION_PLAN.md at the repository root with the full plan for turning the Punctiva template into an offline-first Flutter app.
+Documented the proposed Statement and Outcome, four bottom-navigation screens and the commitment, check-in and settings data model.
+Specified Material 3 light and dark themes, the lib/ folder layout, pure domain rules for check-in status and statistics, and milestones M1 to M6.
+Mapped each milestone to its screenshot (01-app-shell through 06-dark-mode), verification steps, release steps and open risks.
+
+### Keylogger Report
+The newest log, setup/keylogger/Windows/logs/2026-12-24__12-00-09.log (861 B), records the Step 1 audit prompt and the user's "yes" approval.
+It also shows the follow-up message "yes and install flutter" typed in the opencode - punctiva VS Code window.
+The log covers reading PROMPT.md, auditing Source-Code/apk/assets/setup and checking Flutter, git, Python, ADB and OpenCode, the same checkpoint this plan commit answers.
+No keylogger text contains the plan file itself; this commit is the agent's response to those instructions.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
