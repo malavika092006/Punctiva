@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [47b1f3a] - 2026-12-24 14:58:05 IST
+
+- **Progression**: `b11553a` --> `2d637d6` --> `47b1f3a`
+- **Old Commit Hash**: `b11553a` (changelog commit: `2d637d6`)
+- **New Commit Hash**: `47b1f3a`
+- **Timestamp (IST)**: `2026-12-24 14:58:05 IST`
+- **Commit Message**: `feat(progress): implement M5 analytics, 7-day chart and mastery list`
+
+### Progression Summary
+Implemented Milestone M5: built ProgressScreen with current/best streak cards, answered and accuracy stats, daily goal bar, 7-day activity bar chart, and per-mark mastery list linking directly to lessons. Verified flutter analyze (0 errors) and flutter test (5/5 passed). Screenshot not captured.
+
+### Keylogger Report
+Latest log 2026-12-24__14-21-48.log (2305 bytes) reflects user approval ('yes') for the M5 commit checkpoint. Matches commit 47b1f3a containing ProgressScreen analytics.
+
+---
+
 ## [b11553a] - 2026-12-24 14:55:48 IST
 
 - **Progression**: `6bfa220` --> `2fc5656` --> `b11553a`
