@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [6ccf01d] - 2026-12-24 19:40:40 IST
+
+- **Progression**: `36ab2b2` --> `0f70c67` --> `6ccf01d`
+- **Old Commit Hash**: `36ab2b2` (changelog commit: `0f70c67`)
+- **New Commit Hash**: `6ccf01d`
+- **Timestamp (IST)**: `2026-12-24 19:40:40 IST`
+- **Commit Message**: `docs(readme): add workflow, features, and target users`
+
+### Progression Summary
+Updated README.md with target users, included features (12 punctuation marks, 36 practice questions, analytics, Material 3 light/dark themes, offline storage), a Mermaid app workflow diagram, repository structure, and local development/build commands.
+
+### Keylogger Report
+Latest log 2026-12-24__19-37-34.log (9 bytes) reflects the user requesting README.md with workflow, features, and target users and approving the commit checkpoint with 'yes'. Matches commit 6ccf01d containing the updated README.md.
+
+---
+
 ## [36ab2b2] - 2026-12-24 15:08:02 IST
 
 - **Progression**: `e17f2e0` --> `36ab2b2`
