@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [36ab2b2] - 2026-12-24 15:08:02 IST
+
+- **Progression**: `e17f2e0` --> `36ab2b2`
+- **Old Commit Hash**: `e17f2e0`
+- **New Commit Hash**: `36ab2b2`
+- **Timestamp (IST)**: `2026-12-24 15:08:02 IST`
+- **Commit Message**: `docs(changelog): record progression for e17f2e0`
+
+### Progression Summary
+Implemented Milestone M6: built SettingsScreen with System/Light/Dark theme switcher, reading size chips, daily goal selector, haptics toggle, reset confirmation dialog, and app version card. Expanded widget_test.dart with Learn, Quick Quiz, and Dark mode tests. Verified flutter analyze (0 errors) and flutter test (8/8 passed). Screenshot not captured.
+
+### Keylogger Report
+Latest log 2026-12-24__15-03-05.log (49 bytes) reflects user approval ('yes') for the M6 commit checkpoint. Matches commit 36ab2b2 containing SettingsScreen and expanded widget tests.
+
+---
+
 ## [e17f2e0] - 2026-12-24 15:06:04 IST
 
 - **Progression**: `47b1f3a` --> `bcfc2ab` --> `e17f2e0`
